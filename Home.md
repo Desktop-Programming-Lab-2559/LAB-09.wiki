@@ -90,4 +90,5 @@ GDI+ (Graphics Device Interface Plus) เป็นกราฟฟิกส์ไ
 ##การทดลอง
 * ให้เปลี่ยน Color และ HatchStyle เป็นแบบต่างๆ เพื่อดูความเปลี่ยนแปลง
 
-
+### References
+[MSDN: HatchStyle Enumeration](https://msdn.microsoft.com/en-us/library/system.drawing.drawing2d.hatchstyle(v=vs.110).aspx)
